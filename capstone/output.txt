@@ -1,0 +1,272 @@
+===== SOCIAL NETWORK EXPLORER =====
+1. Add User
+2. View User Profile
+3. Update User Profile
+4. Add Friendship
+5. Remove Friendship
+6. Show Connections
+7. Shortest Path (BFS)
+8. Friends of Friends (DFS)
+9. Friend Suggestions
+10. Demo Mode
+11. Exit
+Enter choice: 1
+Enter User ID: u108
+Enter Name: Rajni
+Enter Age: 17
+Enter interests separated by comma: music ,dance
+User Rajni added successfully!
+------------------------------------------------------------------------------------------------------------
+
+===== SOCIAL NETWORK EXPLORER =====
+1. Add User
+2. View User Profile
+3. Update User Profile
+4. Add Friendship
+5. Remove Friendship
+6. Show Connections
+7. Shortest Path (BFS)
+8. Friends of Friends (DFS)
+9. Friend Suggestions
+10. Demo Mode
+11. Exit
+Enter choice: 2
+Enter User ID: u108
+
+===== USER PROFILE =====
+User ID   : u108
+Name      : Rajni
+Age       : 17
+Interests : music , dance
+--------------------------------------------------------------------------------------------------------------
+
+
+===== SOCIAL NETWORK EXPLORER =====
+1. Add User
+2. View User Profile
+3. Update User Profile
+4. Add Friendship
+5. Remove Friendship
+6. Show Connections
+7. Shortest Path (BFS)
+8. Friends of Friends (DFS)
+9. Friend Suggestions
+10. Demo Mode
+11. Exit
+Enter choice: 3
+Enter User ID: u108
+Enter new name: Rajni Khushwaha
+Enter new age: 17
+Enter new interests separated by comma: Music , Dance
+Profile updated successfully!
+--------------------------------------------------------------------------------------------------------------
+
+
+===== SOCIAL NETWORK EXPLORER =====
+1. Add User
+2. View User Profile
+3. Update User Profile
+4. Add Friendship
+5. Remove Friendship
+6. Show Connections
+7. Shortest Path (BFS)
+8. Friends of Friends (DFS)
+9. Friend Suggestions
+10. Demo Mode
+11. Exit
+Enter choice: 4
+Enter first user: u101
+Enter second user: u108
+Friendship added between u101 and u108
+--------------------------------------------------------------------------------------------------------------
+
+
+===== SOCIAL NETWORK EXPLORER =====
+1. Add User
+2. View User Profile
+3. Update User Profile
+4. Add Friendship
+5. Remove Friendship
+6. Show Connections
+7. Shortest Path (BFS)
+8. Friends of Friends (DFS)
+9. Friend Suggestions
+10. Demo Mode
+11. Exit
+Enter choice: 5
+Enter first user: u102
+Enter second user: u108
+Friendship removed between u102 and u108
+--------------------------------------------------------------------------------------------------------------
+
+
+===== SOCIAL NETWORK EXPLORER =====
+1. Add User
+2. View User Profile
+3. Update User Profile
+4. Add Friendship
+5. Remove Friendship
+6. Show Connections
+7. Shortest Path (BFS)
+8. Friends of Friends (DFS)
+9. Friend Suggestions
+10. Demo Mode
+11. Exit
+Enter choice: 6
+Enter User ID: u101
+
+Friends of u101:
+u108
+--------------------------------------------------------------------------------------------------------------
+
+
+===== SOCIAL NETWORK EXPLORER =====
+1. Add User
+2. View User Profile
+3. Update User Profile
+4. Add Friendship
+5. Remove Friendship
+6. Show Connections
+7. Shortest Path (BFS)
+8. Friends of Friends (DFS)
+9. Friend Suggestions
+10. Demo Mode
+11. Exit
+Enter choice: 7
+Start User: u101
+Target User: u108
+Shortest Path: ['u101', 'u108']
+--------------------------------------------------------------------------------------------------------------
+
+
+===== SOCIAL NETWORK EXPLORER =====
+1. Add User
+2. View User Profile
+3. Update User Profile
+4. Add Friendship
+5. Remove Friendship
+6. Show Connections
+7. Shortest Path (BFS)
+8. Friends of Friends (DFS)
+9. Friend Suggestions
+10. Demo Mode
+11. Exit
+Enter choice: 8
+Start User: u101
+Enter depth: 3
+u101
+--------------------------------------------------------------------------------------------------------------
+
+
+===== SOCIAL NETWORK EXPLORER =====
+1. Add User
+2. View User Profile
+3. Update User Profile
+4. Add Friendship
+5. Remove Friendship
+6. Show Connections
+7. Shortest Path (BFS)
+8. Friends of Friends (DFS)
+9. Friend Suggestions
+10. Demo Mode
+11. Exit
+Enter choice: 9
+Enter User ID: u101
+User not found!
+--------------------------------------------------------------------------------------------------------------
+
+
+===== SOCIAL NETWORK EXPLORER =====
+1. Add User
+2. View User Profile
+3. Update User Profile
+4. Add Friendship
+5. Remove Friendship
+6. Show Connections
+7. Shortest Path (BFS)
+8. Friends of Friends (DFS)
+9. Friend Suggestions
+10. Demo Mode
+11. Exit
+Enter choice: 10
+User Neha added successfully!
+User Riya added successfully!
+User Raj added successfully!
+User Kunal added successfully!
+User Priya added successfully!
+User Arjun added successfully!
+Profile updated successfully!
+Profile updated successfully!
+
+===== USER PROFILE =====
+User ID   : u101
+Name      : Neha
+Age       : 21
+Interests : music, tech
+
+===== USER PROFILE =====
+User ID   : u102
+Name      : Riya
+Age       : 21
+Interests : gaming, music
+
+===== USER PROFILE =====
+User ID   : u103
+Name      : Raj
+Age       : 22
+Interests : sports, tech
+Friendship added between u101 and u102
+Friendship added between u101 and u103
+Friendship added between u102 and u104
+Friendship added between u103 and u105
+Friendship added between u104 and u106
+Friendship added between u105 and u106
+Friendship added between u102 and u105
+Friendship added between u101 and u106
+Friendship removed between u102 and u104
+
+Friends of u101:
+u102
+u103
+u106
+
+Friends of u105:
+u103
+u106
+u102
+
+===== BFS SHORTEST PATH =====
+Path from u101 to u105: ['u101', 'u102', 'u105']
+Path from u102 to u106: ['u102', 'u101', 'u106']
+
+===== DFS DEPTH SEARCH =====
+Depth 2 from u101:
+u101
+u102
+u105
+u103
+u106
+u104
+
+===== FRIEND SUGGESTIONS =====
+
+Top suggestions for u101:
+u105 -> Common Interests Score: 1
+u104 -> Common Interests Score: 0
+--------------------------------------------------------------------------------------------------------------
+
+
+===== SOCIAL NETWORK EXPLORER =====
+1. Add User
+2. View User Profile
+3. Update User Profile
+4. Add Friendship
+5. Remove Friendship
+6. Show Connections
+7. Shortest Path (BFS)
+8. Friends of Friends (DFS)
+9. Friend Suggestions
+10. Demo Mode
+11. Exit
+Enter choice: 11
+Exiting program...
