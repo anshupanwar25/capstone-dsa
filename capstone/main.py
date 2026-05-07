@@ -9,7 +9,7 @@ from sorting import *
 def demo_data():
 
     # ADD USERS
-    add_user("u101", "Neha", 20, ["music", "tech"])
+    add_user("u101", "Anshu", 20, ["music", "tech"])
     add_user("u102", "Riya", 21, ["gaming", "music"])
     add_user("u103", "Raj", 22, ["sports", "tech"])
     add_user("u104", "Kunal", 23, ["coding", "movies"])
